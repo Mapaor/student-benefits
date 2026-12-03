@@ -211,6 +211,13 @@
     "url": "https://cursor.com/students"
   },
   {
+    "title": "Taskade",
+    "description": "Free plan for personal and class projects. Taskade Genesis turns one prompt into a working app; Taskade EVE is the agent in the workspace.<br><br>New subscribers: code <strong>CYBER</strong> for 30% off the first invoice on a yearly plan through December 31, 2026 — type CYBER on the payment page at <a href='https://www.taskade.com/pricing'>taskade.com/pricing</a>. Yearly Pro, Business, and Max qualify; Max monthly qualifies. Monthly Starter, Pro, and Business excluded. Enterprise and one-time license excluded.",
+    "imageSrc": "/assets/benefits/taskade.webp",
+    "tags": ["Productivity", "AI", "Collaboration", "SaaS"],
+    "url": "https://www.taskade.com/pricing"
+  },
+  {
     "title": "Slack",
     "description": "Slack education program: Universities or legal student organizations can apply for a 85% discount on Slack Pro or Business+ plans.",
     "imageSrc": "/assets/benefits/slack.webp",
